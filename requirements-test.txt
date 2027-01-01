@@ -5,7 +5,7 @@
 #   pyyaml          — tests/test_adapters.py, cli/mission_cli.py, security/fuzzer.py
 #   jsonschema      — tests/test_schemas.py, tests/test_ci_workflow_schema.py
 #   pyjwt           — tests/test_token_exchange_q004.py
-pytest>=8,<9
-PyYAML>=6,<7
+pytest>=9.2.0,<10
+PyYAML>=6.0.5,<7
 jsonschema>=4,<5
-PyJWT>=2,<3
+PyJWT>=2.15.1,<3
